@@ -36,4 +36,5 @@ kubectl get pods
 
 This should show the `mypod` pod in the `Running` state.
 
-Note that static pods are tied to a specific worker node, so if you want to run the same pod on multiple nodes, you need to create a separate manifest file for each node and place it in the `/etc/kubernetes/manifests/` directory on that node's file system.
+**Note that static pods are tied to a specific worker node, so if you want to run the same pod on multiple nodes, you need to create a separate manifest file for each node and place it in the `/etc/kubernetes/manifests/` directory on that node's file system.**
+
