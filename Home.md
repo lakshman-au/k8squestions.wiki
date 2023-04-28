@@ -1,4 +1,4 @@
 Welcome to the k8s questions wiki!
 
-
-[Static Pods](https://github.com/lakshman-au/k8squestions/wiki/Pods)
+* [Pods](https://github.com/lakshman-au/k8squestions/wiki/Pod)
+* [Static Pods](https://github.com/lakshman-au/k8squestions/wiki/Pods)
