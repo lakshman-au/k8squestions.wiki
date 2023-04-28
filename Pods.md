@@ -1,4 +1,4 @@
-what is Static Pod?
+## Static  Pods
 * Static pods are pods that are managed directly by the kubelet on a worker node. They are defined by a static pod manifest file that is placed in a specific directory on the worker node's file system. The kubelet reads this file and starts the pod automatically, without needing to communicate with the Kubernetes API server. 
 * Static pods are typically used for simple, standalone workloads that don't need to be managed by the Kubernetes control plane, or for bootstrapping components like the kubelet itself. 
 * Static pods are not scalable or easily updatable, as each pod is tied to a specific worker node.
@@ -38,7 +38,7 @@ This should show the `mypod` pod in the `Running` state.
 
 **Note that static pods are tied to a specific worker node, so if you want to run the same pod on multiple nodes, you need to create a separate manifest file for each node and place it in the `/etc/kubernetes/manifests/` directory on that node's file system.**
 
-
+Questions On Static Pods
 
 **1. How do you specify the location of the static pod manifest file?**
 
