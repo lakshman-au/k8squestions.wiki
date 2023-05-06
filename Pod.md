@@ -48,7 +48,7 @@ In this example, the pod has two containers defined in the `spec.containers` fie
 
 Note that the two containers share the same network namespace, so they can communicate with each other using `localhost` and any exposed ports.
 
-**6. Pod definition file that uses a HostPath volume and a Volume Mount:?**
+**7. Pod definition file that uses a HostPath volume and a Volume Mount:?**
 
 ```
 apiVersion: v1
