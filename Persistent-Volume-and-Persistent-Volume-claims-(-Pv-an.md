@@ -22,3 +22,19 @@ It's important to note that the behavior of PVs after usage by Pods depends on t
 
 **3. Recycle: The PV is deleted and the underlying storage resource is reset to its initial state, ready to be used by another Pod.**
 
+Create Persistent Volume Yaml
+```
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: pv-log
+spec:
+  capacity:
+    storage: 100Mi
+  accessModes:
+    - ReadWriteMany
+  hostPath:
+    path: /pv/log
+  persistentVolumeReclaimPolicy: Retain
+```
+In this example, the Persistent Volume is named **"pv-log" and has a storage capacity of 100Mi**. The access mode is set to **ReadWriteMany**, which allows multiple Pods to read and write to the volume simultaneously. The Host Path is set to **"/pv/log"**, which is the path on the host where the volume is located. The **reclaim policy is set to Retain**, which means that the volume will not be deleted automatically when it's released.
