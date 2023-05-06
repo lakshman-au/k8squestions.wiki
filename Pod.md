@@ -47,3 +47,24 @@ In this example, the pod has two containers defined in the `spec.containers` fie
 * The second container is named `sidecar-container` and uses the `mysidecarimage` image. It runs a command using `/bin/sh` to print a message every 10 seconds to indicate that the sidecar container is running.
 
 Note that the two containers share the same network namespace, so they can communicate with each other using `localhost` and any exposed ports.
+
+**6. Pod definition file that uses a HostPath volume and a Volume Mount:?**
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: webapp
+spec:
+  containers:
+  - name: webapp
+    image: nginx
+    volumeMounts:
+    - name: log-volume
+      mountPath: /log
+  volumes:
+  - name: log-volume
+    hostPath:
+      path: /var/log/webapp
+      type: Directory
+```
