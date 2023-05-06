@@ -22,7 +22,7 @@ It's important to note that the behavior of PVs after usage by Pods depends on t
 
 **3. Recycle: The PV is deleted and the underlying storage resource is reset to its initial state, ready to be used by another Pod.**
 
-Create Persistent Volume Yaml
+## Create Persistent Volume Yaml
 ```
 apiVersion: v1
 kind: PersistentVolume
